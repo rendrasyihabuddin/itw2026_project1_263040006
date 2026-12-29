@@ -1,0 +1,310 @@
+/*--variable--*/
+:root {
+    --font-heaading: "Bricolage Grotesque", Arial, sans-serif;
+    --font-main: "Public Sans", Arial, sans-serif;
+}
+
+/*--GAYA DASAR--*/
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0 20px;
+    max-width: 1000px;
+    font-family: var(--font-main);
+    color: #ece8df;
+    background-color: #12141a;
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heaading);
+    line-height: 1.15;
+}
+
+h1 {
+    font-size: 2.6rem;
+    margin: 0 0 15px;
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin: 0 0 25px;
+    display: inline-block;
+}
+
+h3 {
+    font-size: 1.25rem;
+    margin: 0 0 8px;
+}
+
+a{
+    color: #d4af6a;
+}
+
+img {
+    max-width: 100%;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+/*--NAVIGASI--*/
+nav {
+    padding: 18px 0;
+    border-bottom: 1px solid #2c303d;
+}
+
+nav > a {
+    font-family: var(--font-heaading);
+    font-size: 1.4rem;
+    font-weight: 800;
+    text-decoration: none;
+    color: #ece8df;
+}
+
+nav ul {
+    margin-top: 8px;
+}
+
+
+nav li {
+    display: inline-block;
+    margin-right: 18px;
+}
+
+nav li a {
+    font-weight: 600;
+    text-decoration: none;
+    color: #ece8df;
+}
+
+nav li a:hover {
+    color: #d4af6a;
+    border-bottom: 3px solid #8c6f3d;
+}
+
+/*--hero--*/
+.hero {
+    padding: 40px 0;
+}
+
+.label {
+    margin: 0 0 5px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #d4af6a;
+}
+
+.hero-text p {
+    font-size: 1.15rem;
+    color: #a3a8b5;
+}
+
+.hero img {
+    display: block;
+    width: 230px;
+    height: auto;
+    margin-top: 35px;
+    border-radius: 115px 115px 16px 16px;
+    box-shadow: 12px 12px 0 #8c6f3d;
+}
+
+/*--TOMBOL--*/
+.button {
+    display: inline-block;
+    padding: 12px 26px;
+    background-color: #d4af6a;
+    color: #12141a;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 30px;
+}
+
+.button:hover {
+    background-color: #ece8df;
+    color: #12141a;
+}
+
+/*--SECTION--*/
+section {
+    padding: 45px 0;
+}
+
+/*--TENTANG SAYA--*/
+.facts li {
+    margin-bottom: 12px;
+    padding: 14px 18px;
+    background-color: #1c1f29;
+    border-left: 6px solid #8c6f3d;
+    border-radius: 8px;
+    box-shadow: 0px 2px 8px rgb(0, 0, 0, 0.4);
+}
+
+.facts strong {
+    display: block;
+    font-family: var(--font-heaading);
+    font-size: 1.2rem;
+    color: #d4af6a;
+}
+
+/*--PROYEK--*/
+.projects {
+    display: grid;
+    gap: 25px;
+}
+
+article {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background-color: #1c1f29;
+    border: 1px solid #2c303d;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+}
+
+article:hover {
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.6);
+}
+
+article img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    object-position: top;
+    border-bottom: 4px solid #8c6f3d;
+}
+
+.card-body {
+    flex: 1;
+    padding: 18px;
+}
+
+.card-body p {
+    margin: 0 0 15px;
+    color: #a3a8b5;
+}
+
+.card-link {
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 2px solid #8c6f3d;
+}
+
+/*keahlian*/
+
+.skills li {
+    display: inline-block;
+    margin: 0 8px 10px 0;
+    padding: 8px 20px;
+    background-color: #1c1f29;
+    border: 2px solid #d4af6a;
+    border-radius: 30px;
+    font-weight: 600;
+    color: #d4af6a;
+}
+
+/*kontak*/
+
+.contact {
+    margin-bottom: 40px;
+    padding: 35px 25px;
+    background-color: #1c1f29;
+    border: 1px solid #8c6f3d;
+    border-radius: 18px;
+}
+
+.contact .links li {
+    display: inline-block;
+    margin-right: 18px;
+}
+
+.contact .links a {
+color: #ece8df;
+}
+
+/*FOOTER BAGIAN BAWAH*/
+
+footer {
+    padding: 20px 0 30px;
+    text-align: center;
+    color: #a3a8b5;
+    border-top: 1PX solid #2c303d;
+}
+
+/*tablet*/
+@media (min-width: 768px) {
+    body {
+        padding: 0 40px;
+    }
+
+
+h1 { font-size: 3.6rem; }
+h2 { font-size: 2.2rem; }
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    margin-top: 0;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 70px 0;
+}
+
+.hero img {
+    width: 270px;
+    margin-top: 0;
+}
+  
+
+.about {
+    display: flex;
+    gap: 40px;
+}
+
+.about-text {
+    flex: 2;
+}
+
+.facts {
+    flex: 1;
+}
+
+.projects {
+    grid-template-columns: 1fr 1fr;
+}
+
+.contact {
+    padding: 50px 45px;
+}
+}
+
+
+/* Dekstop */
+@media (min-width: 1024px) {
+    h1 { font-size: 4.4rem; }
+
+    .hero img {
+        width: 320px;
+    }
+
+
+.projects {
+    grid-template-columns: 1fr 1fr 1fr;
+}
+}
